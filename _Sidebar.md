@@ -14,5 +14,7 @@
 **Compile and Run**
 * [Compile and Package Maven Build](https://github.com/AGLDWG/ldspider/wiki/Maven-Compile)
 
+* [Sample Run Options](https://github.com/AGLDWG/ldspider/wiki/Run-Options)
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
