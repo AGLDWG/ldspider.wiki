@@ -4,4 +4,4 @@
 
 **Compile and package without test scripts**
 
-`mvn verify -Dmaven.test.skip=true`
+`mvn package -Dmaven.test.skip=true`
