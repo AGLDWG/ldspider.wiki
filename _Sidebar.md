@@ -4,9 +4,11 @@
 
 * [Linux Fresh Install Setup](https://github.com/AGLDWG/ldspider/wiki/Linux-Fresh-Install-Setup)
 
-* [Java Installation](https://github.com/AGLDWG/ldspider/wiki/Java-Install)
+* [Java Install](https://github.com/AGLDWG/ldspider/wiki/Java-Install)
 
-* [Tomcat Installation](https://github.com/AGLDWG/ldspider/wiki/Tomcat-Install)
+* [Tomcat Install](https://github.com/AGLDWG/ldspider/wiki/Tomcat-Install)
+
+* [Apache Jena Fuseki Install](https://github.com/AGLDWG/ldspider/wiki/Apache-Jena-Fuseki-Install)
 
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
