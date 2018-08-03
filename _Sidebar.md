@@ -16,5 +16,7 @@
 
 * [Sample Run Options](https://github.com/AGLDWG/ldspider/wiki/Run-Options)
 
+* [Sample SPARQL Queries](https://github.com/AGLDWG/ldspider/wiki/Sample-SPARQL-Queries)
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
