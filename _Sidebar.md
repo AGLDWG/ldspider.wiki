@@ -10,5 +10,7 @@
 
 * [Apache Jena Fuseki Install](https://github.com/AGLDWG/ldspider/wiki/Apache-Jena-Fuseki-Install)
 
+* [Github Init & Maven Install](https://github.com/AGLDWG/ldspider/wiki/Github-Initialization-and-Maven-Install)
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
