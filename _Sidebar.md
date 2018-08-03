@@ -18,5 +18,14 @@
 
 * [Sample SPARQL Queries](https://github.com/AGLDWG/ldspider/wiki/Sample-SPARQL-Queries)
 
+**Resources**
+* [Original LDSpider Wiki](https://github.com/ldspider/ldspider/wiki)
+
+* [LDSpider CLI](https://github.com/ldspider/ldspider/wiki/GettingStartedCommandLine)
+
+* [Maven](https://maven.apache.org/)
+
+* [Apache Jena Fuseki](https://jena.apache.org/documentation/fuseki2/)
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
