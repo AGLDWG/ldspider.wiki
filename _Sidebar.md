@@ -12,5 +12,9 @@
 
 * [Github Init & Maven Install](https://github.com/AGLDWG/ldspider/wiki/Github-Initialization-and-Maven-Install)
 
+**Compile and Run**
+
+
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
