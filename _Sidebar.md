@@ -12,7 +12,7 @@
 * [Github Init & Maven Install](https://github.com/AGLDWG/ldspider/wiki/Github-Initialization-and-Maven-Install)
 
 **Compile and Run**
-* [Compile and Package Maven Build](https://github.com/AGLDWG/ldspider/wiki/Maven-Compile)
+* [Compile and Package Maven Build](https://github.com/AGLDWG/ldspider/wiki/Maven-Compile-and-Build)
 
 * [Sample Run Options](https://github.com/AGLDWG/ldspider/wiki/Run-Options)
 
