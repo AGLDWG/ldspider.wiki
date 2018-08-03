@@ -1,4 +1,4 @@
-![(https://github.com/AGLDWG/ldspider/wiki)](http://www.linked.data.gov.au/style/img/agldwg-logo-ochre-150.png)
+[![AGLDWG Logo](http://www.linked.data.gov.au/style/img/agldwg-logo-ochre-150.png)](https://github.com/AGLDWG/ldspider/wiki)
 
 **Wiki**
 
