@@ -1,3 +1,5 @@
+![AGLDWG Logo](http://www.linked.data.gov.au/style/img/agldwg-logo-ochre-150.png)
+
 **Wiki**
 
 * [Home](https://github.com/AGLDWG/ldspider/wiki)
