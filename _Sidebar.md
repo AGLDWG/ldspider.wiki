@@ -11,3 +11,6 @@
 * [Java Installation](https://github.com/AGLDWG/ldspider/wiki/Java-Install)
 
 * [Tomcat Installation](https://github.com/AGLDWG/ldspider/wiki/Tomcat-Install)
+
+**External Links**
+* [AGLDWG Website](http://www.linked.data.gov.au/)
