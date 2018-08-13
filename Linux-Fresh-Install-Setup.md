@@ -4,7 +4,7 @@
 
 `sudo apt-get upgrade`
 
-`sudo timedatect1 set-timezone Country/City` 
+`sudo timedatectl set-timezone Country/City` 
 
 >eg, Australia/Brisbane
 
