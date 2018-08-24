@@ -30,7 +30,7 @@ Lastly, restart the server.
 
 `sudo service tomcat7 restart`
 
-As an additional option, we found on larger runs that we maxed out our hard drive memory and required an additional partition to hold the database. You can modify the template of tdb2 datasets by following the below commands:
+As an additional option, we found on larger runs that we maxed out our hard drive memory and required an additional partition to hold the database. You can modify the template of tdb2 datasets by following the below commands: (Replace new-partition with your partition location)
 
 `mkdir /new-partition/databases`
 
