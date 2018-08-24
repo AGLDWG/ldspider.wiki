@@ -30,6 +30,21 @@ Lastly, restart the server.
 
 `sudo service tomcat7 restart`
 
+As an additional option, we found on larger runs that we maxed out our hard drive memory and required an additional partition to hold the database. You can modify the template of tdb2 datasets by following the below commands:
+
+`mkdir /new-partition/databases`
+
+`cd /etc/fuseki/templates`
+
+`sudo vim config-tdb2`
+
+Change the below line:
+
+`tdb2:location "{FUSEKI_BASE}/databases/{NAME}" ;`
+
+To the below: (Replace new-partition with your partition location)
+
+`tdb2:location "/new-partition/databases/{NAME}" ;`
 
 
 
