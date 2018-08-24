@@ -27,5 +27,7 @@
 
 * [Apache Jena Fuseki](https://jena.apache.org/documentation/fuseki2/)
 
+* [Fuseki/Tomcat Install](https://github.com/nicholascar/fuseki-tomcat-install)
+
 **External Links**
 * [AGLDWG Website](http://www.linked.data.gov.au/)
