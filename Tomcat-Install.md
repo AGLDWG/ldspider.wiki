@@ -8,6 +8,8 @@
 
 `sudo sh -c 'echo "CATALINA_BASE=\"/var/lib/tomcat7/\"" >> /etc/environment'`
 
+`source /etc/environment`
+
 Edit the tomcat-users.xml file in /var/lib/tomcat7/conf directory to add roles, usernames and passwords.
 
 > Eg, Using Vim
