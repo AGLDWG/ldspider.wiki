@@ -30,8 +30,8 @@ Lastly, restart the server.
 
 `sudo service tomcat7 restart`
 
-Additional options for increasing JVM memory, the below examble has a 30Gb maximum and 4Gb start:
 
-`export _JAVA_OPTIONS="-Xmx30720m -Xms4096m"`
+
+
 
 
