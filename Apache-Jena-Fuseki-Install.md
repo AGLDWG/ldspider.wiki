@@ -8,6 +8,10 @@ Apache Jena Fuseki is a SPARQL server. Check the latest [version](https://jena.a
 
 `sudo chown -R tomcat7 /etc/fuseki`
 
+`sudo sh -c 'echo "FUSEKI_BASE=\"/etc/fuseki/\"" >> /etc/environment'`
+
+`source /etc/environment`
+
 `sudo cp apache-jena-fuseki-3.8.0/fuseki.war /var/lib/tomcat7/webapps/`
 
 `rm apache-jena-fuseki-3.8.0.tar.gz`
